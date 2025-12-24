@@ -1,0 +1,10 @@
+# sensitive data
+master.txt
+passwords.txt
+
+# python cache
+__pycache__/
+*.pyc
+
+# system
+.DS_Store
